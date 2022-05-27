@@ -1,0 +1,19 @@
+#database:
+#  enabled: false
+#  create: false
+
+#management:
+#  restman:
+#    enabled: true
+#  username: bob
+#  password: demo
+
+#existingBundle:
+#  enabled: true
+#  configMaps:
+#  - name: hello-world-bundle
+
+#imagePullSecret:
+#  enabled: true
+#  username:
+#  password:
